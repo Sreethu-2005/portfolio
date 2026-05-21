@@ -55,7 +55,7 @@ function Home() {
           <div className="absolute w-[300px] h-[300px] rounded-full bg-slate-950/50 backdrop-blur-xl border border-white/10 shadow-[0_0_50px_rgba(0,0,0,0.5)]"></div>
 
           <img
-            src="sreethu.jpeg"
+            src="/image/sreethu.jpeg"
             alt="sreethu"
             className="relative z-10 w-64 h-64 md:w-72 md:h-72 object-cover rounded-full border-4 border-white/20 shadow-2xl 
             hover:scale-105 hover:border-cyan-400/50 transition-all duration-500"
